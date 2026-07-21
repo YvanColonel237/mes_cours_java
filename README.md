@@ -1,0 +1,1 @@
+Une formation complete que j'avais effectué en 2023 avec Java 21
